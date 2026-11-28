@@ -1,6 +1,8 @@
 
 <div align="center">
-
+<div align="center">
+  <img src="YOUR_BANNER_IMAGE_URL" width="100%" alt="Ankit Pal - DevOps Engineer"/>
+</div>
   <img src="https://github.com/ankit6823/blob/Main/Your%20paragraph%20text.png" width="100%" alt="Ankit Pal Banner"/>
 
   # 👋 Hi, I'm Ankit Pal
